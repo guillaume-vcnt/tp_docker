@@ -1,0 +1,22 @@
+{
+  "name": "tp_docker",
+  "version": "1.0.0",
+  "description": "TP : Créer un conteneur Docker et installer une application",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2"
+  },
+  "keywords": [],
+  "author": "Unknown <unknown@mail.com>",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
